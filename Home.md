@@ -1,6 +1,6 @@
 # Welkom bij onze Wiki
 
-Ons groepje bestaat uit: Annelinde, Patrick en Jesse  
+Deze opdracht is **zelfstandig** gemaakt.  
 In deze wiki laten we onze werkwijze zien en ons werkproces. Klik hieronder op de links om de verschillende werkprocessen te zien. 
 
 [1. Analyseren 🕵🏻](https://github.com/OvenMagnetron/look-and-feel-corporate-identity/wiki/1.-Analyseren-%F0%9F%95%B5%F0%9F%8F%BB)
