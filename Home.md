@@ -1,4 +1,4 @@
-# Welkom bij onze Wiki
+# Welkom bij mijn Wiki
 
 Deze opdracht is **zelfstandig** gemaakt.  
 In deze wiki laten we onze werkwijze zien en ons werkproces. Klik hieronder op de links om de verschillende werkprocessen te zien. 
